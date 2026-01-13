@@ -1,0 +1,8 @@
+{
+  "name": "VOXA AI Platform",
+  "description": "An advanced AI-powered platform that transforms natural language descriptions into fully functional applications, games, and websites without writing code.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
